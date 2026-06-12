@@ -9,6 +9,8 @@
 #ifndef Type_h
 #define Type_h
 
+#include <cstdint>
+
 typedef int PIECE;
 
 #define SELECTED 1

@@ -197,7 +197,7 @@ public:
         w_all = w_rook | w_knight | w_bishop | w_queen | w_king | w_pawn;
         b_all = b_rook | b_knight | b_bishop | b_queen | b_king | b_pawn;
         all = w_all | b_all;
-        empty = ~w_all;
+        empty = ~all;
     }
     
     void undoMove(){
